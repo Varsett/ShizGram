@@ -12,7 +12,7 @@ descriptions.
 **[Latest release →](https://github.com/Varsett/ShizGram/releases/latest)**  
 File: `ShizGram.apk`
 
-Current version: **1.1.1**.
+Current version: **1.1.2**.
 
 ## Installation
 
@@ -33,18 +33,22 @@ Requirements: Meta Quest 3 (arm64), Android 8.0+, internet, Telegram account.
 - categories: Games, Video, Photos, Audio, Archives, Documents, Programs, Other;
 - **Favorites** — a star on each card, a separate group and a
   “Download Favorites” button; the game stays in its original category;
+- ascending/descending sort (arrow next to the sort dropdown);
+- **Favorites** is also available in the move-to-category list;
 - **Available channels** — a searchable list of the account's channels and
   groups with favorite checkboxes and quick switching; the list is cached and
   refreshed with the “Refresh” button;
 - select all, show selected only, move items between categories;
-- multi-part archive grouping (`*.001`, `*.zip.001`, `*.partN.rar`, `*.z01`, `*.r00`);
+- multi-part archive grouping (`*.001`, `*.zip.001`, `*.partN.rar`, `*_partN.rar`, `*.z01`, `*.r00`);
 - download all parts of an archive or only the selected ones;
 - progress, pause, cancel and resume;
 - game cards: cover, trailer, screenshots, translated description and API info;
 - manual game-to-package binding when automatic detection fails;
 - settings export/import to ZIP with selectable sections: UI settings, game
   bindings, favorites, catalog database, game catalog cache and Telegram account;
-- automatic updates via GitHub Releases.
+- automatic updates via GitHub Releases;
+- **help** via the “?” button: quick start, categories, downloading, games, API and security;
+- **English interface** with an EN/RU language switch in the header.
 
 ## Telegram API keys
 
