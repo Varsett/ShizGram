@@ -23,6 +23,7 @@ Telegram channel file catalog for Meta Quest 3.
 - Game cards: cover, trailer, screenshots, translated description, API information.
 - Manual game-to-package binding and automatic binding via the catalog and the FFA list (package, game and release names); falls back to name matching when FFA is unavailable.
 - Colored card info: size, part count, publication date, category and `#channel`.
+- Game information shows the FFA release date and the Telegram publication date.
 - Screenshots button is disabled when API links have expired.
 - Help via the “?” button with quick start and sections.
 - Russian and English interface; the language is switched in Settings.
