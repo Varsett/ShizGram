@@ -21,9 +21,11 @@ Telegram channel file catalog for Meta Quest 3.
 - Multi-part archive grouping: `.001`, `.zip.001`, `.partN.rar`, `_partN.rar`, `.z01`, `.r00`.
 - Download all archive parts or only selected ones; two parallel downloads, progress, pause, cancel, resume.
 - Game cards: cover, trailer, screenshots, translated description, API information.
-- Manual game-to-package binding and automatic binding via the catalog and the FFA list (package, game and release names); falls back to name matching when FFA is unavailable.
+- Manual game-to-package binding and automatic binding via the catalog; FFA is used only for games not identified by name and falls back silently when unavailable.
+- Manual binding shows the full FFA list; game names and packages are highlighted in different colors.
 - Colored card info: size, part count, publication date, category and `#channel`.
 - Game information shows the FFA release date and the Telegram publication date.
+- The channel name in the header preserves its original case.
 - Screenshots button is disabled when API links have expired.
 - Help via the “?” button with quick start and sections.
 - Russian and English interface; the language is switched in Settings.
