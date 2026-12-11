@@ -27,6 +27,7 @@ Telegram channel file catalog for Meta Quest 3.
 - Help via the “?” button with quick start and sections.
 - Russian and English interface; the language is switched in Settings.
 - Settings for row density, separate media window, “Link” visibility, scan limit and the number of parallel downloads.
+- Message cache and downloaded file cache sizes; cache clear buttons (downloaded archives in `ShizGram` are not deleted).
 - Custom `api_id` and `api_hash`; changing keys resets the session.
 - Export and import settings by section: interface, bindings, favorites, database, cache, account (session and API keys).
 - Import applies only the data present in the archive; a separate warning for the account section.
