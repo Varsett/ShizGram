@@ -5,7 +5,7 @@
 Telegram channel file catalog for Meta Quest 3.
 
 **Download:** [latest release](https://github.com/Varsett/ShizGram/releases/latest) · `ShizGram.apk`  
-**Version:** 1.1.4
+**Version:** 1.1.5
 
 ## Features
 
@@ -21,7 +21,8 @@ Telegram channel file catalog for Meta Quest 3.
 - Multi-part archive grouping: `.001`, `.zip.001`, `.partN.rar`, `_partN.rar`, `.z01`, `.r00`.
 - Download all archive parts or only selected ones; two parallel downloads, progress, pause, cancel, resume.
 - Game cards: cover, trailer, screenshots, translated description, API information.
-- Manual game-to-package binding and automatic binding via the catalog.
+- Manual game-to-package binding and automatic binding via the catalog and the FFA list (package, game and release names); falls back to name matching when FFA is unavailable.
+- Colored card info: size, part count, publication date, category and `#channel`.
 - Screenshots button is disabled when API links have expired.
 - Help via the “?” button with quick start and sections.
 - Russian and English interface; the language is switched in Settings.
@@ -30,6 +31,7 @@ Telegram channel file catalog for Meta Quest 3.
 - Export and import settings by section: interface, bindings, favorites, database, cache, account (session and API keys).
 - Import applies only the data present in the archive; a separate warning for the account section.
 - Automatic updates via GitHub Releases without signing in.
+- Update check and manual download buttons without an exposed GitHub link.
 - Security: TDLib session in internal storage, sign-out, active-sessions note.
 - Downloads are saved to `Android/data/com.quas.tgdownloader/files/ShizGram/`.
 
